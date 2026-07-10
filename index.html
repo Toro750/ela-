@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Until You Bloom Again</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked-scroll">
+
+    <!-- Ambient Backgrounds -->
+    <div id="ambient-rain" class="ambient-layer"></div>
+    <div id="ambient-sun" class="ambient-layer"></div>
+
+    <!-- Weather Effects -->
+    <div id="weather-container">
+        <div id="rain-layer"></div>
+        <div id="particles-layer"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="app-container">
+        
+        <!-- Opening Screen -->
+        <section id="opening" class="fullscreen-section">
+            <div class="glass-panel intro-panel reveal-on-load">
+                <h1 class="title">Until You Bloom Again</h1>
+                <p class="subtitle">For Ela 🌸</p>
+                
+                <div class="intro-text">
+                    <p>Some days...</p>
+                    <p>even getting out of bed feels like a victory.</p>
+                </div>
+
+                <button id="begin-journey-btn" class="magical-btn">
+                    <span class="btn-text">Begin The Journey</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- The Journey -->
+        <div id="journey-content">
+            
+            <!-- First Flower -->
+            <section id="first-flower" class="story-section">
+                <div class="glass-panel text-center fade-up">
+                    <div class="svg-container">
+                        <svg viewBox="0 0 100 150" class="elegant-flower">
+                            <path class="stem draw-path" d="M 50 150 Q 65 100 50 50" fill="none" stroke="#8c9e82" stroke-width="1.5"/>
+                            <path class="leaf draw-path delay-1" d="M 50 110 Q 75 95 80 120 Q 60 125 50 110" fill="none" stroke="#8c9e82" stroke-width="1"/>
+                            <path class="leaf draw-path delay-2" d="M 50 80 Q 25 65 20 90 Q 40 95 50 80" fill="none" stroke="#8c9e82" stroke-width="1"/>
+                            <g class="bloom">
+                                <path class="petal" d="M 50 50 C 40 30 60 30 50 50" fill="#fdfbf7" stroke="#e8d8c8" stroke-width="0.5"/>
+                                <path class="petal" d="M 50 50 C 35 40 35 60 50 50" fill="#fdfbf7" stroke="#e8d8c8" stroke-width="0.5"/>
+                                <path class="petal" d="M 50 50 C 65 40 65 60 50 50" fill="#fdfbf7" stroke="#e8d8c8" stroke-width="0.5"/>
+                                <circle cx="50" cy="48" r="4" fill="#eecf84" class="flower-center"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <h2>The First Flower</h2>
+                    <div class="content-text">
+                        <p>Every beautiful garden starts with a single, quiet bloom. It doesn't rush. It doesn't compare itself to others.</p>
+                        <p>It simply rests in the earth until it is ready.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Butterfly Garden -->
+            <section id="butterfly-garden" class="story-section">
+                <div class="glass-panel text-center large-panel fade-up">
+                    <h2>Butterfly Garden</h2>
+                    <p class="instruction-text">Gently touch a butterfly...</p>
+                    
+                    <div id="butterfly-container">
+                        <!-- Butterflies generated via JS -->
+                    </div>
+
+                    <div id="butterfly-message" class="hidden-message">
+                        <p id="b-msg-text" class="elegant-message"></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Memory Tree -->
+            <section id="memory-tree" class="story-section">
+                <div class="glass-panel text-center large-panel fade-up">
+                    <h2>The Memory Tree</h2>
+                    <p class="instruction-text">Leaves of appreciation. Tap to reveal.</p>
+                    
+                    <div class="tree-container">
+                        <svg viewBox="0 0 200 250" class="tree-svg">
+                            <path class="tree-trunk" d="M 100 250 Q 95 150 100 80 M 100 160 Q 70 120 40 90 M 100 130 Q 140 90 160 60 M 70 140 Q 50 100 60 70 M 130 100 Q 150 70 130 40" fill="none" stroke="#7a6b5d" stroke-width="2"/>
+                        </svg>
+                        <div id="leaves-container">
+                            <!-- Leaves generated via JS -->
+                        </div>
+                    </div>
+
+                    <div id="leaf-message" class="hidden-message">
+                        <p id="l-msg-text" class="elegant-message"></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sunflower Field -->
+            <section id="sunflower-field" class="story-section">
+                <div class="glass-panel text-center full-width-panel fade-up">
+                    <h2>A Field of Light</h2>
+                    <div class="content-text">
+                        <p>Sunflowers turn towards the light to grow. But on cloudy days, they turn to face each other, sharing their energy.</p>
+                        <p>Whenever things feel heavy, know that you never have to face the clouds alone.</p>
+                    </div>
+                    
+                    <div class="sunflower-row">
+                        <!-- Sunflowers generated via JS for elegant SVG rendering -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Letter Section -->
+            <section id="letter-section" class="story-section">
+                <div class="glass-panel letter-panel fade-up">
+                    <h2 class="letter-title">For You, Ela</h2>
+                    <div class="letter-content">
+                        <p>Dearest Ela,</p>
+                        <p>I know the days can sometimes feel endless and your energy seems to slip through your fingers like sand. But I want you to remember something incredibly important.</p>
+                        <p>Healing isn't about becoming someone entirely different. It isn't a race to a finish line.</p>
+                        <p>It's simply about returning to the beautiful, vibrant person you've always been. The person whose spirit brings so much warmth to the world around her.</p>
+                        <p>Just like nature takes its time to transition from winter to spring, your body needs time to find its rhythm again. And that is perfectly okay.</p>
+                        <p>Take all the time you need to rest, to breathe, and to heal.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Final Bloom -->
+            <section id="final-bloom" class="story-section text-center">
+                <div class="glass-panel final-panel fade-up">
+                    <div class="sunset-glow"></div>
+                    <h2>The world never stopped believing in spring...</h2>
+                    <h3 class="gold-text">even during winter.</h3>
+                    
+                    <div class="final-text-block">
+                        <p>So don't stop believing in yourself.</p>
+                        <p>You are blooming.</p>
+                        <p>Even if today you can't see it.</p>
+                    </div>
+
+                    <div class="footer-note">
+                        <p>Made with care for someone who deserves brighter days. ✨</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
